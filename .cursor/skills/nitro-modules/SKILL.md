@@ -7,9 +7,6 @@ description: >-
   or native modules built with the Nitro stack. Designed  
   for any workspace.
 license: MIT  
-metadata:  
-  spec: [https://agentskills.io/specification.md](https://agentskills.io/specification.md)
-  docs-tree: [https://github.com/mrousavy/nitro/tree/main/docs/docs](https://github.com/mrousavy/nitro/tree/main/docs/docs)
 ---
 
 # Nitro modules
